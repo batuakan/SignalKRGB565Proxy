@@ -1,0 +1,5 @@
+GET https://boat-data-service.skippo.io/data/mapAll
+Authorization: Basic d2ViQ2xpZW50OndrRGRHa0dqaEtpRnV2TjQ1eA==
+Content-Type: application/json
+Origin: https://www.skippo.se
+Host: boat-data-service.skippo.io
